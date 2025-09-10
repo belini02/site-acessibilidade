@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Design de unhas artísticas, nail art e tendências. Conheça nossa galeria e entre em contato para agendar seu design personalizado.">
+    
+    <title>Design de Unhas - Nail Art Studio</title>
+
+    <!-- Fonts e CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="p-3 bg-light shadow-sm">
+        <nav class="container d-flex justify-content-between align-items-center" role="navigation" aria-label="Menu principal">
+            <a href="#inicio">
+                <img src="marimari.png" class="nav-img" alt="Logo Nail Art Studio" loading="lazy">
+            </a>
+            <ul class="nav">
+                <li class="nav-item"><a class="nav-link fw-semibold" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessinilidade">
+                <button id= "botao-acessibilidade" class=" btn btn-primary fw-bold
+                 rotacao-botao" aria-expanded="false">acessibilidade</button>
+            </div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+            <button id="aumentar-fonte" clas="btn btn-primary fw-bold" aria-label="Aumentar 
+            o tamanho da fonte">A+</button>
+            <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="diminuir 
+            o tamanho da fonte">A-</button>
+            <button id="alterar-contraste" class="btn btn-primary fw-bold"> <i class="bi 
+                bi-shadows"></i></button>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="container my-5">
+
+        <!-- Seção Início -->
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-4">
+                    <h1 class="display-4 text-primary fw-bold">Bem-vinda ao Mundo das Unhas Artísticas</h1>
+                    <img src="img/logo-design-unhas.png" class="mb-3 img-fluid" alt="Logo Design de Unhas" width="563" height="278" loading="lazy">
+                    <a href="#nails-design" class="btn btn-primary btn-lg rounded-pill fw-semibold">Quero Conhecer!</a>
+                </div>
+  
+            </div>
+        </section>
+
+        <!-- O que é Design de Unhas -->
+        <section id="nails-design" class="my-5">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center mb-3">
+                    <img src="img/design-unhas-1.jpg" class="rounded-pill shadow" alt="Design de unhas em tons de rosa" width="273" height="331" loading="lazy">
+                </div>
+                <div class="col-md-8">
+                    <h2 class="fw-bold">O que é Design de Unhas?</h2>
+                    <p>O design de unhas é uma arte que envolve a decoração e embelezamento das unhas, criando padrões e estilos personalizados. Pode incluir desenhos, pedrarias, esmaltes diferentes e até mesmo técnicas como <strong>nail art</strong> e uso de adesivos. Essa arte tem crescido muito nos últimos anos, com uma enorme diversidade de estilos. <em>Fonte: Nail Art Studio</em></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria" class="my-5">
+            <h2 class="text-center mb-4">Galeria de Designs</h2>
+            <div class="container">
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-4">
+                        <img src="unha1.jpeg" class="img-fluid rounded-5 shadow" alt="Unhas decoradas com glitter" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="unha2.jpg" class="img-fluid rounded-5 shadow" alt="Unhas com tons nude e dourado" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="unha3.jpeg" class="img-fluid rounded-5 shadow" alt="Design de unhas coloridas" loading="lazy">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="img/unhas-design-4.jpg" class="img-fluid rounded-5 shadow" alt="Unhas artísticas com pedrarias" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="my-5">
+            <div class="container">
+                <div class="p-5 bg-light rounded-5 shadow">
+                    <h2 class="text-center mb-4">Entre em contato</h2>
+                    <form action="enviar.php" method="POST">
+                        <div class="mb-3">
+                            <label for="nome" class="form-label">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3" placeholder="Digite seu nome completo" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">E-mail</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3" placeholder="Digite seu e-mail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-3" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center p-4 bg-dark text-white">
+        <p class="mb-2">Acesse nossas redes:</p>
+        <div class="d-flex justify-content-center gap-3 fs-4">
+            <a href="#" aria-label="WhatsApp" class="text-white"><i class="bi bi-whatsapp"></i></a>
+            <a href="#" aria-label="Instagram" class="text-white"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="TikTok" class="text-white"><i class="bi bi-tiktok"></i></a>
+        </div>
+        <p class="mt-3 small">Desenvolvido por Nail Art Studio. Projeto fictício sem fins comerciais.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
